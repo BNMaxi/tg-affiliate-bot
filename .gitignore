@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.save
+*.session
+node_modules/
+bun.lockb
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.session-journal
+messages.db
+.DS_Store
